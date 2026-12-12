@@ -1,0 +1,21 @@
+# Research data
+data/
+results/
+
+# Virtual environment
+.venv/
+
+# Audio
+*.wav
+*.WAV
+*.flac
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.pkl
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
